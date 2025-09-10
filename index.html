@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mars IT School Shop</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <img src="./images/download.png" alt="MARS IT School" />
+      <nav>
+        <a href="#">Home</a>
+        <a href="#">Learning</a>
+        <a href="#" class="active">Shop</a>
+      </nav>
+      <h2 class="post-btn">Haridalar tarixi</h2>
+    </header>
+
+    <div class="container">
+      <div class="search-bar">
+        <input id="searchInput" type="text" placeholder="search...." />
+        <button onclick="filterItems()">click</button>
+      </div>
+
+      <div id="itemsContainer" class="items">
+        <div class="item" data-name="Blog uchun Sticker">
+          <img src="images/sticker-pack.c4adc1e2.png" alt="Blog uchun Sticker" />
+          <h3>Blog uchun Sticker</h3>
+          <p class="price">1400 quvvat 100 Coins</p>
+          <p>2 dona mavjud</p>
+        </div>
+
+        <div class="item" data-name="Mars pen">
+          <img src="./images/Shop_pen-removebg-preview.png" alt="Mars pen" />
+          <h3>Mars pen</h3>
+          <p class="price">25 Coins</p>
+          <p>6 dona mavjud</p>
+        </div>
+
+        <div class="item" data-name="Strobar">
+          <img src="./images/Shop_strobar-removebg-preview.png" alt="Strobar" />
+          <h3>Strobar</h3>
+          <p class="price">49 Coins</p>
+          <p>1 dona mavjud</p>
+        </div>
+
+        <div class="item" data-name="Keyboard sticker">
+          <img
+            src="./images/Shop_keyboard_sticker-removebg-preview.png"
+            alt="Keyboard sticker"
+          />
+          <h3>Keyboard sticker</h3>
+          <p class="price">49 Coins</p>
+          <p>10 dona mavjud</p>
+        </div>
+
+        <div class="item" data-name="Branded Sticker Pack">
+          <img
+            src="./images/Shop_stickers-removebg-preview.png"
+            alt="Branded Sticker Pack"
+          />
+          <h3>Branded Sticker Pack</h3>
+          <p class="price">50 Coins</p>
+          <p>1 dona mavjud</p>
+        </div>
+
+        <div class="item" data-name="Mars rug">
+          <img src="./images/Shop_rug-removebg-preview.png" alt="Mars rug" />
+          <h3>Mars rug</h3>
+          <p class="price">99 Coins</p>
+          <p>6 dona mavjud</p>
+        </div>
+
+        <div class="item" data-name="Branded Cap">
+          <img src="./images/Shop_cap-removebg-preview.png" alt="Branded Cap" />
+          <h3>Branded Cap</h3>
+          <p class="price">149 Coins</p>
+          <p>1 dona mavjud</p>
+        </div>
+
+        <div class="item" data-name="Branded Thermos">
+          <img
+            src="./images/Shop_thermos-removebg-preview.png"
+            alt="Branded Thermos"
+          />
+          <h3>Branded Thermos</h3>
+          <p class="price">199 Coins</p>
+          <p>4 dona mavjud</p>
+        </div>
+
+        <div class="item" data-name="Phone stand">
+          <img
+            src="./images/Shop_phone_stand-removebg-preview.png"
+            alt="Phone stand"
+          />
+          <h3>Phone stand</h3>
+          <p class="price">199 Coins</p>
+          <p>5 dona mavjud</p>
+        </div>
+
+        <div class="item" data-name="Screen Glasses">
+          <img
+            src="./images/Group_513198-removebg-preview.png"
+            alt="Screen Glasses"
+          />
+          <h3>Screen Glasses</h3>
+          <p class="price">299 Coins</p>
+          <p>1 dona mavjud</p>
+        </div>
+
+        <div class="item" data-name="Wireless mouse">
+          <img
+            src="./images/Shop_mouse_wireless_2-removebg-preview.png"
+            alt="Wireless mouse"
+          />
+          <h3>Wireless mouse</h3>
+          <p class="price">299 Coins</p>
+          <p>5 dona mavjud</p>
+        </div>
+
+        <div class="item" data-name="Cyclops Glasses">
+          <img
+            src="./images/Group_513183-removebg-preview.png"
+            alt="Cyclops Glasses"
+          />
+          <h3>Cyclops Glasses</h3>
+          <p class="price">299 Coins</p>
+          <p>1 dona mavjud</p>
+        </div>
+
+        <div class="item" data-name="USB flash drive">
+          <img
+            src="./images/Shop_flash_drive-removebg-preview.png"
+            alt="USB flash drive"
+          />
+          <h3>USB flash drive</h3>
+          <p class="price">299 Coins</p>
+          <p>2 dona mavjud</p>
+        </div>
+
+        <div class="item" data-name="Wireless keyboard">
+          <img
+            src="./images/Shop_keyboard_wireless-removebg-preview_1.png"
+            alt="Wireless keyboard"
+          />
+          <h3>Wireless keyboard</h3>
+          <p class="price">350 Coins</p>
+          <p>1 dona mavjud</p>
+        </div>
+
+        <div class="item" data-name="Mouse">
+          <img
+            src="./images/Shop_mouse_game-removebg-preview.png"
+            alt="Mouse"
+          />
+          <h3>Mouse</h3>
+          <p class="price">359 Coins</p>
+          <p>1 dona mavjud</p>
+        </div>
+
+        <div class="item" data-name="Branded Hoodie">
+          <img
+            src="./images/Shop_hudi-removebg-preview.png"
+            alt="Branded Hoodie"
+          />
+          <h3>Branded Hoodie</h3>
+          <p class="price">399 Coins</p>
+          <p>9 dona mavjud</p>
+        </div>
+
+        <div class="item" data-name="Keyboard">
+          <img src="images/keyboard-removebg-preview.png" alt="Keyboard" />
+          <h3>Keyboard</h3>
+          <p class="price">399 Coins</p>
+          <p>3 dona mavjud</p>
+        </div>
+
+        <div class="item" data-name="Cool Light Glasses">
+          <img
+            src="images/Group_513181-removebg-preview.png"
+            alt="Cool Light Glasses"
+          />
+          <h3>Cool Light Glasses</h3>
+          <p class="price">499 Coins</p>
+          <p>1 dona mavjud</p>
+        </div>
+
+        <div class="item" data-name="AirPods">
+          <img src="images/Shop_Airpods-removebg-preview.png" alt="AirPods" />
+          <h3>AirPods</h3>
+          <p class="price">499 Coins</p>
+          <p>2 dona mavjud</p>
+        </div>
+
+        <div class="item" data-name="Keyboard&mouse">
+          <img
+            src="images/Shop_keyboard_3in1_3-removebg-preview.png"
+            alt="Keyboard&mouse"
+          />
+          <h3>Keyboard&mouse</h3>
+          <p class="price">559 Coins</p>
+          <p>4 dona mavjud</p>
+        </div>
+
+        <div class="item" data-name="Mars Backpack">
+          <img src="images/Shop_backpack-removebg-preview.png" alt="" />
+          <h3>Mars Backpack</h3>
+          <p class="price">559 Coins</p>
+          <p>1 dona mavjud</p>
+        </div>
+
+        <div class="item" data-name="Airpods Max">
+          <img src="images/Shop_AirPodsmax-removebg-preview.png" alt="Airpods Max" />
+          <h3>Airpods Max</h3>
+          <p class="price">559 Coins</p>
+          <p>1 dona mavjud</p>
+        </div>
+
+        <div class="item" data-name="Wireless keyboard & mouse">
+          <img src="images/Shop_keyboardmouse-removebg-preview.png" alt="Wireless keyboard & mouse" />
+          <h3>Wireless keyboard & mouse</h3>
+          <p class="price">599 Coins</p>
+          <p>7 dona mavjud</p>
+        </div>
+
+        <div class="item" data-name="Smart watch">
+          <img src="images/Shop_smart_watch-removebg-preview.png" alt="Smart watch" />
+          <h3>Smart watch</h3>
+          <p class="price">899 Coins</p>
+          <p>3 dona mavjud</p>
+        </div>
+
+        <div class="item" data-name="Powerbank">
+          <img src="images/Shop_Powerbank-removebg-preview.png" alt="Powerbank" />
+          <h3>Powerbank</h3>
+          <p class="price">899 Coins</p>
+          <p>3 dona mavjud</p>
+        </div>
+
+        <div class="item" data-name="Yandex Station">
+          <img src="images/Shop_Yandex_station-removebg-preview.png" alt="Yandex Station" />
+          <h3>Yandex Station</h3>
+          <p class="price">1999 Coins</p> 
+          <p>3 dona mavjud</p>
+        </div>
+
+        <div class="item" data-name="Smartphone">
+          <img src="./images/Shop_phone-removebg-preview.png" alt="Smartphone" />
+          <h3>Smartphone</h3>
+          <p class="price">3699 Coins</p>
+          <p>Ushbu tovarga oldindan buyurtma berish mumkin</p>
+        </div>
+
+        <div class="item" data-name="Planshet Samsung">
+          <img src="images/Shop_planshet-removebg-preview.png" alt="Planshet Samsung" />
+          <h3>Planshet Samsung</h3>
+          <p class="price">4999 Coins</p>
+          <p>Ushbu tovarga oldindan buyurtma berish mumkin</p>
+        </div>
+
+        <div class="item" data-name="Playstation 5">
+          <img src="images/Shop_PS5-removebg-preview.png" alt="Playstation 5" />
+          <h3>Playstation 5</h3>
+          <p class="price">7449 Coins</p>
+          <p>Ushbu tovarga oldindan buyurtma berish mumkin</p>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <p>MARS IT School 2022 | <a href="#">Политика конфиденциальности</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
